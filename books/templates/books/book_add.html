@@ -1,0 +1,10 @@
+﻿{% extends 'books/base.html' %}
+{% block title %}Add Book{% endblock %}
+{% block content %}
+<h2>Add a New Book</h2>
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_table }}
+    <button type="submit">Save</button>
+</form>
+{% endblock %}

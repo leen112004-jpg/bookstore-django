@@ -1,0 +1,25 @@
+﻿{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Online Bookstore{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'books/css/style.css' %}">
+</head>
+<body>
+    <header class="navbar">
+        <h1> Online Bookstore</h1>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="{% url 'index' %}">Home</a></li>
+                <li><a href="{% url 'book_list' %}">All Books</a></li>
+                <li><a href="{% url 'book_add' %}">Add Book</a></li>
+                <li><a href="{% url 'book_search' %}">Search</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="content">
+        {% block content %}{% endblock %}
+    </main>
+</body>
+</html>

@@ -1,0 +1,16 @@
+﻿{% extends 'books/base.html' %}
+{% block title %}Search{% endblock %}
+{% block content %}
+<h2>Search Books</h2>
+<form method="get">
+    {{ form.as_p }}
+    <button type="submit">Search</button>
+</form>
+    {% if results is not None %}
+<ol>
+    {% for book in results %}
+    <li><a href="{% url 'book_detail' book.id %}">{{ book.title }}</a> — {{ book.author.name }}</li>
+    {% endfor %}
+</ol>
+    {% endif %}
+{% endblock %}

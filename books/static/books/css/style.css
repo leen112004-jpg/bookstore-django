@@ -1,0 +1,45 @@
+﻿body {
+    font-family: Arial, sans-serif;
+    background: #f7f5f2;
+    margin: 0;
+}
+
+.navbar {
+    background: #3b2f2f;
+    color: white;
+    padding: 16px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+}
+
+    .nav-links a {
+        color: #f2e9dc;
+        text-decoration: none;
+    }
+
+.content {
+    max-width: 900px;
+    margin: 24px auto;
+    padding: 0 16px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background: #3b2f2f;
+    color: white;
+}

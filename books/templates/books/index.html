@@ -1,0 +1,13 @@
+﻿{% extends 'books/base.html' %}
+{% load static %}
+{% block title %}Home{% endblock %}
+{% block content %}
+<img src="{% static 'books/images/bookstore.jpg' %}" alt="Bookstore" style="max-width:100%;">
+<h2>Welcome to the Online Bookstore</h2>
+<ul>
+    <li>Total Books: {{ total_books }}</li>
+    <li>Total Authors: {{ total_authors }}</li>
+</ul>
+<a href="{% url 'book_list' %}">Browse Books</a>
+<a href="{% url 'book_add' %}">Add a New Book</a>
+{% endblock %}
